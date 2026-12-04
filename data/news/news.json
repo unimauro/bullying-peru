@@ -1,6 +1,6 @@
 {
   "dataset": "Noticias y casos relevantes (2025-2026)",
-  "retrieval_date": "2026-12-03",
+  "retrieval_date": "2026-12-04",
   "verification_levels": [
     "REPORTADO",
     "INVESTIGACION_PERIODISTICA",
@@ -9,6 +9,30 @@
   ],
   "note": "Fuente C (periodística). Ningún caso 'reportado' se presenta como 'confirmado'. No se publican datos personales de menores.",
   "data": [
+    {
+      "date": "2026-12-03",
+      "media": "Latina Noticias",
+      "title": "Anaflex Mujer | Juntas aliviamos nuestro mundo real y digital",
+      "department": "Nacional",
+      "topic": "violencia_escolar",
+      "summary": "",
+      "verification_level": "REPORTADO",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLXRzdUhwMGNGa0hwa25pQmNFakpvOVd6VDkxRTA2dU9pQjYtTHVZdXVBZ1drVWlNWWRjWFN4NnVpaGpRbEhieUx1am56NFMyb3lWU1ZWekVtbUxjcS03QzZMLXFOQjlacFdkbm82TjBCMHFQa1BsbFp3UmFOMFh1Sms3OVBxMDZKRnRwMVZlcDNUbHJGN2lnMkNrN1ZkcHhXRzdZYWdPNA?oc=5",
+      "image": "assets/news/auto_68c09424.webp",
+      "auto": true
+    },
+    {
+      "date": "2026-11-29",
+      "media": "Diario Correo",
+      "title": "Arequipa: Abuso escolar termina con la vida de un menor e investigan posibles omisiones en el colegio",
+      "department": "Nacional",
+      "topic": "violencia_escolar",
+      "summary": "",
+      "verification_level": "REPORTADO",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSTNfeDRtZXJsaU5hQXV5My11aUxRRlEwOVVta0NMeUdMOFZ3Y3BxTUdVX1VVeUtRVkhVSVZhbmJCMl8zRHZkcTZSaWxqVGt2VTA5eFp0SWpMdkQtVG9UTW1QVHZOQlFUdUQtY3o4cHRDYWFpRFY0VThjaG53bkctZU0zSzI3bWhDVTJsUVRxdEpOVXdQNlQxR2ZOS2owX25iWHNyV1FTRkZUWEdoamI3NnlpMHQ2aThfMTZXcG1jWTdUb25haUMyZXlvSXdLR3dtbVI0SDZTVkpUdVljZ0lQYzRubFnSAfgBQVVfeXFMT19rbzdKOEpJSGczZzlycEtZc2ZQOU1FYnMwQlRSeGVaa1FfemQwcGdYWFd3UUlZNEU5VnFrUEFpT25RWTZnUVdvbGZJQUdOOUFlZnctcmpteWFIM2pnMnM5U0tzbzdEOXN0T2xINTNpelQ2TVZCaWpXWlpRdGRCVkZOckwtU003WkJhaFUzZHVhcFBPNC1pN2VUMTlMSXhzdmFveFc3ZThfQzJoeWJIc1VjNWVCemhKb24zYV9DSktyYnhMWktBbnVOd2tGNVBLRzVwZGVmT2NtaGNpeEJxZ0QwYWU5SkJpSEswTF9IZnE5VzlhYzdRdjA?oc=5",
+      "image": "assets/news/auto_18370ee7.webp",
+      "auto": true
+    },
     {
       "date": "2026-11-26",
       "media": "Expreso",
@@ -152,31 +176,7 @@
       "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPVDJaWHVXTjlWdFVqdmxPZjZUNkt2YTVGVV9kQ1dWci11ZlZHbi1aNXZwd3NmT3RDc3AxMzBETXVwWUR1ZnNDczVPYVVhbHAzbnU3cnlqQjBtSUVDNFFEcFdkZlY2TElWWm8xNG10bkZOd19FdWtwODhDOGNxRVhOa1g3akV5MGdwcjVHbWRZS0h0aERxUUdwTEthMDZKeU1RU25GQTV1ZU1faHJXZzBjV0E0MVhrRVJXOVBOaTBrV1FQcjhHOXRHV0R4YjBVbWlXcDRSQkQwX3FhMmRPdFkybEMwQUVpVGo1bUFjRHlxQUdzQmF3Z3BPVnFuVi1iNWU2YUlma0dyLU5rQmpJSHVqcTlzNzN6ekotTGN1a2NKbFJsQWp6aHRfRHljWEIyd1g1YjZNbVB3?oc=5",
       "image": "assets/news/auto_8c6056ac.webp",
       "auto": true
-    },
-    {
-      "date": "2026-11-14",
-      "media": "La República",
-      "title": "Estrellas de ‘La gran sangre: Ojo x Ojo’ impactan al aparecer en alfombra roja en forma de toalla higiénica para frenar el bullying infantil",
-      "department": "Nacional",
-      "topic": "violencia_escolar",
-      "summary": "",
-      "verification_level": "REPORTADO",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNc1lMbE5CQUQ3TENKUk1MdW9WZ3B6NzRJVXZVem45T0hwVUhHYWFsVWRvc3hpMjBrd1hUOWoweXZ5dXFOX2NGOTFXWURwa1k2UUM4cTFBNGRZeU9XMVFwdFNRX094eWZzaWk4M1MtR3BRVXEwMjQ4akJ3akZ3a1BRSUwzTldOQzlxNUNjaUU1ZXpleXMza0p5TDIzMWd3X2xlelFVWE5uN29IVndYYlJHb3Q1d1ZuQnhTZHBrUVB2WmpsWEMxYXVTM205Z3RGdEd5d0d0MFFLcjVudGZRcWNjOWtvTmVyZ0lKSFBTdF9UWHp5Z0hjQU5DWDY0ZFkwd2F5SHFUNlB6eFctMTZ2RmfSAZMCQVVfeXFMTUdlWnRiSEFMTWNLN2RCOVZ4NFVvbmZfT2ZKZ2h3X21rT2JvUW1DV0pkRVdDdTBJT0YxZTBXbXloSFZfeVJaZlVJUmQ2VlBBTzRxeVJLVS1PWmtjVFRmR3RuNTZLUmtGNXMxSEhHS1dNRUc2WHplQmdBQ1hpNGZVSWhYUXBhaFpVelVxallfVk1xRXNieUE4M3VUQVJNQlZlY3ZwTGRnLUpfdmdvR1RUNFVsSXpHQ19Od3pFc245MkMybzJFMTgzaFZlb29mRFFYMDFWQ09zTlBBbmVRdGVYVmdBV2I0MzhJVFRoQXJmVWFHSDhHQ1ItR1dGem8wbF9wNTJ3Yk51Z1FsbWtadkRMUDFEOXc?oc=5",
-      "image": "assets/news/auto_ec90c1a7.webp",
-      "auto": true
-    },
-    {
-      "date": "2026-11-12",
-      "media": "Infobae",
-      "title": "El papa ante 60.000 jóvenes en Perú: Hoy son ustedes un signo de esperanza",
-      "department": "Nacional",
-      "topic": "violencia_escolar",
-      "summary": "",
-      "verification_level": "REPORTADO",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOam1pSHkwbkszRzBWb0w1MDU5STJxbUVWSHdVR29kVU9vOGVyeGxlbnJLcUE2WGp3dVBpVnBYbTNPckJMQlBSNU9PMnlNekdkUmxaaUtFTXlOWWZnZ25DWGJnTU8wS3lXanI3TkcxVmUyOVdfSEE1TjE1NkdNZ0U4X0pZM1VDNTI2NzJfWk14Wmt6Y3NSeU1kTHpjYkxDZUtUcXBFcHU1MHhXblVVajhkaF9MNGVpVnVzdEpGS09PLWRoWTDSAd4BQVVfeXFMUFQxUjQwWUd4eWpyTmdLUEZPZndBa3VzLWs3UG1pa29mSzBYNlptRHNhTDU0OVltNXI2eF9iRkFJNUZ6YWdlV3VxVTFaSklMTm8ycHFnNDBQb1QyR0Vra2loLTR6ak5pU1lKYnByc3lKODA2UTY1RW9TOW81Z3FwT0pjSkpnaTRPRHRabUtncjAzNk82NjdhdV94dGotOVFMR0hCZEtXM0VSNkxPeHU2SDBOUzdaSGtfY21wUFZ2VWRndGQ2YkRLalE0djhkUlhMY19TcGNMaFN5OXg0SEhn?oc=5",
-      "image": "assets/news/auto_8bba7ba6.webp",
-      "auto": true
     }
   ],
-  "last_auto_update": "2026-12-03T13:08:01.646726+00:00"
+  "last_auto_update": "2026-12-04T19:37:07.830557+00:00"
 }
