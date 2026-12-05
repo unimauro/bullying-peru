@@ -1,6 +1,6 @@
 {
   "dataset": "Noticias y casos relevantes (2025-2026)",
-  "retrieval_date": "2026-12-04",
+  "retrieval_date": "2026-12-05",
   "verification_levels": [
     "REPORTADO",
     "INVESTIGACION_PERIODISTICA",
@@ -178,5 +178,5 @@
       "auto": true
     }
   ],
-  "last_auto_update": "2026-12-04T19:37:07.830557+00:00"
+  "last_auto_update": "2026-12-05T19:07:19.330760+00:00"
 }
