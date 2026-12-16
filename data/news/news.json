@@ -10,6 +10,18 @@
   "note": "Fuente C (periodística). Ningún caso 'reportado' se presenta como 'confirmado'. No se publican datos personales de menores.",
   "data": [
     {
+      "date": "2026-12-16",
+      "media": "Perú 21",
+      "title": "Madre denuncia acoso escolar tras grabar a su hijo llorando y recibir patadas durante show de Navidad",
+      "department": "Nacional",
+      "topic": "violencia_escolar",
+      "summary": "",
+      "verification_level": "REPORTADO",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeEJ4bkZycTlzQ3Y5R2hCS1JZZXAyenhMcjd2cmhpWnRBbF90M1oxeDF3XzZ5dzVKQ0FiQ0lnQ1ZYaHlYdHNFRjl3dUc0c3p0ZzV5eW02TkYtSzItZVk4ejFESTJLZ3RnM3BoWWVDSTA0Nno2Y3NQVWxBc2F0WDZNY2RhZFl5TlZ6bDBUZE9aUTFyRGlzMWxCTHBzbzdLZms?oc=5",
+      "image": "assets/news/auto_288f9232.webp",
+      "auto": true
+    },
+    {
       "date": "2026-12-11",
       "media": "La República",
       "title": "Violencia escolar supera los 25 mil casos en 2026 y denuncias quedan sin seguimiento: “El SíseVe ha fracasado”",
@@ -164,19 +176,7 @@
       "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQeTJBQ09NcmFEZEhHMUNEQTJ2UHJWQTJEM3dxUE1oQUpsejQ3LXlkNjdEZ1pWYzczRklQNGhFTFhHN3ZIR01OQXVqUFRWTnVGbkx6MUlRWWRwVXd6UEVyMG1Ia0FmY0dtZ0lORWtEQllFWDJhWGVfNlc4OHNfSXJzd2ljTFppbU9uVjNLQXRfQkxuVlN0TEg0U0tlb25EUTB1VFhWNWJLWGdpSVJLRGJtSDFRMUxXWEFONmdzbGJvbnlTRnljTEJXSE9LaVhBbHlqbzhxX1BWdnVtRU05cHYzb0RxREtMamNESGRKSk81X2x6cWpMa3M2ZnpVZXRjeWFZWDRaWGhQdDRqdzJQWGdid3NVT1ppVUU3SFByZEswNUFBMDdoQlN3T0RuR1ZGalk?oc=5",
       "image": "assets/news/auto_572a2f54.webp",
       "auto": true
-    },
-    {
-      "date": "2026-11-23",
-      "media": "Infobae",
-      "title": "Tesorera deja sin fiesta de promoción a escolares: padres denuncian que se gastó los fondos en batallas de TikTok",
-      "department": "Nacional",
-      "topic": "violencia_escolar",
-      "summary": "",
-      "verification_level": "REPORTADO",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMnVhdUVsVF9LeXN0Zm9ISVl6OHBGbW5pZ0NSckVvY1g2YjUxMnhvV2RpMzZXdzJiVW1PS2JHUlZESElLc0dqakhsbXIzOENYUEo4a3N0dS15N25ZZW10S2V4VEEtX0JfRTlsSHQxM01lb1d0OG1RM2sxTl9mVHppbTdmUndEbGdlS19TUmJ0MVJNamp2a2ZXX0lyVFFjcGRvdWd1Q29wS0txMHhNMmM2YTA4MHFkaDVFLTR5eDhNckN6QXVDNktGWlhXQ1dPbHc3RlAzT2lobU9SZmhVV21mS2xLdl9DR24w0gGDAkFVX3lxTE9pQldpMjlhZVJMMlJiU0VSb1ZRbG0tTlF3UVBGdTBDUUF6R2NucUtubGl1bkdIUEVZREg2bFFuRnFGT25TVVFwRXU5YXUwZVEzYWJ2MmF3RHlSOWxVOGNKOGpXTnk4dGxYeU9FTGJRNzhiTzhEMFVCdlVNYS0xUnB1cjBXeTh0d0FVai1vbjNybnpYRjc3Q3hKWkFXcl9PeDJNUlYyNE5UWklBbHBvTVVtREk2RnU5VWhqMVVHY3hacGpOaXZ2N2JqZ1ZOQTdkN1lHMTlybDBIcERtOGxNVzVjYzFhY2NGZ2dBTVlRUnpJd3F0NndoWEtheXJLXzBHX0R4TzA?oc=5",
-      "image": "assets/news/auto_491714a4.webp",
-      "auto": true
     }
   ],
-  "last_auto_update": "2026-12-16T04:56:53.216883+00:00"
+  "last_auto_update": "2026-12-16T20:09:54.637889+00:00"
 }
