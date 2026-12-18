@@ -1,6 +1,6 @@
 {
   "dataset": "Noticias y casos relevantes (2025-2026)",
-  "retrieval_date": "2026-12-17",
+  "retrieval_date": "2026-12-18",
   "verification_levels": [
     "REPORTADO",
     "INVESTIGACION_PERIODISTICA",
@@ -9,6 +9,18 @@
   ],
   "note": "Fuente C (periodística). Ningún caso 'reportado' se presenta como 'confirmado'. No se publican datos personales de menores.",
   "data": [
+    {
+      "date": "2026-12-18",
+      "media": "Perú 21",
+      "title": "Aprueban propuesta de ley para prevenir y sancionar el \"bullying\" y el \"ciberbullying\" en colegios",
+      "department": "Nacional",
+      "topic": "violencia_escolar",
+      "summary": "",
+      "verification_level": "REPORTADO",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUnJ3RndMYUR6SHdSOUQzdTdIUlhJZS1fOUhZU19OZEtzbzEwZUZmc085N2x0RWtrRk5JeHJYWUE4TmZpWEFvRm1zVW00dUpDaHJSX2ItRWoyMkZDeURIR182ZEoxVmpsRFZhSC1IY3BGTi1PRjdPeHBSQ2h1WHhmTnowOS1DeHAzN01pZU9jbkVVaEdBaVp0WlA0ZUNrbElWY2UwVFQxa3ctLXo2VUZfOUktRHQ3U3Z2WWlZLXh0Zw?oc=5",
+      "image": "assets/news/auto_e3beabad.webp",
+      "auto": true
+    },
     {
       "date": "2026-12-16",
       "media": "Perú 21",
@@ -164,19 +176,7 @@
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQVJxYTBycUJvQWhYWlZoZmJ1cXVsN1RQbk1pdm9uZF9WY3dfZThUM2VzVG1sd20tRE5KS213SXpVYnF3Mk5WLVBuWklib0RlYjJxX29ka3VDWjRYZ1lndkFSemNjODdqM1hwUlMwT0VsQ0U0Zl9hcVZyYkc1eFFnSE1xc1dpT0d0bE1mbWZnWHI5VVhQLTg1OUY5TkVKWkgxd1p2eUR6V29aM1VDZnQ5UkgtUWlnczJGN29aaXNNcjgyczR2LTdEbFd4VTZ2c0JzZlNxMVAzbENOMHgwSVNsWVJtMlpCOVVyUE5BRHREOXpOUkN3UXotYTQxVXpLa0tw0gGGAkFVX3lxTE1OdEdyNE5kMVZOQl95TDRmcGc3MDNLcDdSSXlqOW9mejhMM3dBazlRUEgyMldOZW00cGp1cUVmcTdIUGl4TzdRVTJjSTVEYUluQ1RYcFZrYjVpdXBZQmRqY1dZMUxrcmY2ODQ2Mmd4eTRsRF9ZaHhsUUsxWmZ6Q05RYWwwamdNTGUtWDZNLXEwMERZOVllZS1kQ2J4cmpYSEtKOXFmblNzTnpKeVNOMjhiSDFCdzJ2X0sxNC0xWkw3bFJ6U3VMN0VaNjFhdl8yelhQMEx3WmhHY003bG5qRVVEOUJ0cFZxdURvc2pFa2VfOVRZZ1Z6eW9KaWhxZzA3RWdQay13M0E?oc=5",
       "image": "assets/news/auto_885f16f5.webp",
       "auto": true
-    },
-    {
-      "date": "2026-11-23",
-      "media": "Expreso",
-      "title": "Mininter fortalece prevención de violencia en 174 colegios y protege a escolares en entornos de riesgo",
-      "department": "Nacional",
-      "topic": "violencia_escolar",
-      "summary": "",
-      "verification_level": "REPORTADO",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQeTJBQ09NcmFEZEhHMUNEQTJ2UHJWQTJEM3dxUE1oQUpsejQ3LXlkNjdEZ1pWYzczRklQNGhFTFhHN3ZIR01OQXVqUFRWTnVGbkx6MUlRWWRwVXd6UEVyMG1Ia0FmY0dtZ0lORWtEQllFWDJhWGVfNlc4OHNfSXJzd2ljTFppbU9uVjNLQXRfQkxuVlN0TEg0U0tlb25EUTB1VFhWNWJLWGdpSVJLRGJtSDFRMUxXWEFONmdzbGJvbnlTRnljTEJXSE9LaVhBbHlqbzhxX1BWdnVtRU05cHYzb0RxREtMamNESGRKSk81X2x6cWpMa3M2ZnpVZXRjeWFZWDRaWGhQdDRqdzJQWGdid3NVT1ppVUU3SFByZEswNUFBMDdoQlN3T0RuR1ZGalk?oc=5",
-      "image": "assets/news/auto_572a2f54.webp",
-      "auto": true
     }
   ],
-  "last_auto_update": "2026-12-17T17:05:48.581177+00:00"
+  "last_auto_update": "2026-12-18T16:37:45.296227+00:00"
 }
